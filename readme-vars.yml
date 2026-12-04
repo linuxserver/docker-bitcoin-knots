@@ -108,6 +108,7 @@ init_diagram: |
   "bitcoin-knots:latest" <- Base Images
 # changelog
 changelogs:
+  - {date: "04.12.26:", desc: "Changes for Selkies 2.3.0 and built in window manager."}
   - {date: "21.09.26:", desc: "Rebase to Ubuntu Resolute."}
   - {date: "03.04.26:", desc: "Make Wayland default disable with PIXELFLUX_WAYLAND=false."}
   - {date: "02.01.26:", desc: "Add Wayland init logic."}
